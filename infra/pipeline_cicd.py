@@ -66,7 +66,7 @@ class PipelineStack(Stack):
             iam.PolicyStatement(
                 actions=["secretsmanager:GetSecretValue"],
                 resources=[
-                    f"arn:aws:secretsmanager:{self.region}:{self.account}:secret:github-token*"
+                    f"arn:aws:secretsmanager:{self.region}:{self.account}:secret:github-token-glue*"
                 ]
             )
         )

@@ -11,7 +11,7 @@ GlueStack(app, "GlueDemoStack")
 PipelineStack(
     app, "GluePipelineStack",
     github_owner="lahda",  # ex: "john-doe"
-    github_repo="GLUE-CICD",       # ex: "mon-projet-glue"
+    github_repo="AWS-CICD-Glue-CDK",       # ex: "mon-projet-glue"
     github_branch="main"                   # ex: "main" ou "dev"
 )
 
